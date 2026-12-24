@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Phone, Instagram } from "lucide-react";
+import { Mail, Instagram } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -31,21 +31,13 @@ export default function Contact() {
             </a>
 
             <a
-              href="tel:+919149906624"
-              className="inline-flex items-center gap-2 text-sm tracking-wide text-warm-black hover:text-burgundy transition-colors"
-            >
-              <Phone size={16} />
-              <span>+91 91499 06624</span>
-            </a>
-
-            <a
-              href="https://instagram.com/ofc.manazil"
+              href="https://instagram.com/manazil.bhat"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm tracking-wide text-warm-black hover:text-burgundy transition-colors"
             >
               <Instagram size={16} />
-              <span>@ofc.manazil</span>
+              <span>@manazil.bhat</span>
             </a>
           </div>
         </motion.div>
