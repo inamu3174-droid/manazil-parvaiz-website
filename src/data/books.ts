@@ -26,11 +26,11 @@ export const books: Book[] = [
     id: "love-in-modern-age",
     title: "Love in Modern Age",
     subtitle: "Understanding Love and Loss in Today's Generation",
-    author: "Manazil Parvaiz",
+    author: "Manazil Parvez Bhat",
     shortDescription:
       "A thoughtful exploration of modern relationships, love, loss, boundaries, self-respect, and the changing nature of connection in today's generation.",
     longDescription:
-      "Love in Modern Age invites readers into the quiet complexities of contemporary relationships. Through reflective prose, Manazil Parvaiz examines how love is experienced, lost, and reclaimed amid shifting social norms, digital intimacy, and the quiet work of self-respect. This book speaks to those who have loved deeply, lost quietly, and are learning the language of boundaries and patience in a fast-moving world.",
+      "Love in Modern Age invites readers into the quiet complexities of contemporary relationships. Through reflective prose, Manazil Parvez Bhat examines how love is experienced, lost, and reclaimed amid shifting social norms, digital intimacy, and the quiet work of self-respect. This book speaks to those who have loved deeply, lost quietly, and are learning the language of boundaries and patience in a fast-moving world.",
     themes: [
       "Modern relationships & emotional boundaries",
       "Love and loss in the digital age",
@@ -56,11 +56,11 @@ export const books: Book[] = [
     id: "the-mind-we-dont-show",
     title: "The Mind We Don't Show",
     subtitle: "Behind the Masks We Learn to Wear",
-    author: "Manazil Parvaiz",
+    author: "Manazil Parvez Bhat",
     shortDescription:
       "An introspective look at human behavior, hidden emotions, social masks, loyalty, and the quiet ways people think and behave beneath the surface.",
     longDescription:
-      "The Mind We Don't Show peels back the layers of everyday performance. Manazil Parvaiz observes the masks we wear for survival, the fast feelings we suppress, and the quiet loyalty that persists even when words fail. This is a book for those who watch carefully, feel deeply, and wonder what remains when the performance ends.",
+      "The Mind We Don't Show peels back the layers of everyday performance. Manazil Parvez Bhat observes the masks we wear for survival, the fast feelings we suppress, and the quiet loyalty that persists even when words fail. This is a book for those who watch carefully, feel deeply, and wonder what remains when the performance ends.",
     themes: [
       "Social masks and hidden emotions",
       "Human behavior and observation",
@@ -86,11 +86,11 @@ export const books: Book[] = [
     id: "the-miles-of-silent-courage",
     title: "The Miles of Silent Courage",
     subtitle: "The Unheard Voices That Walk Miles Toward Tomorrow",
-    author: "Manazil Parvaiz",
+    author: "Manazil Parvez Bhat",
     shortDescription:
       "A cinematic and inspirational journey through struggle, perseverance, unheard voices, and the quiet courage required to keep moving forward.",
     longDescription:
-      "The Miles of Silent Courage honors the unheard. It is a book about the long walks people take when no one is watching — the private battles, the quiet decisions to continue, and the strength that accumulates with every step toward tomorrow. Manazil Parvaiz gives voice to the silent courage that shapes lives from the inside out.",
+      "The Miles of Silent Courage honors the unheard. It is a book about the long walks people take when no one is watching — the private battles, the quiet decisions to continue, and the strength that accumulates with every step toward tomorrow. Manazil Parvez Bhat gives voice to the silent courage that shapes lives from the inside out.",
     themes: [
       "Struggle and quiet perseverance",
       "Unheard voices and personal growth",
@@ -116,11 +116,11 @@ export const books: Book[] = [
     id: "between-then-and-now",
     title: "Between Then and Now",
     subtitle: "A Collection of Poems",
-    author: "Manazil Parvaiz",
+    author: "Manazil Parvez Bhat",
     shortDescription:
       "A gentle collection of poems about staying calm under pressure, loving without seeking approval, growing as a person, and the space between past and present.",
     longDescription:
-      "Between Then and Now gathers poems that live in the quiet intervals — the moments after decisions, the breaths between who we were and who we are becoming. With elegant restraint, Manazil Parvaiz writes about calm under pressure, love without performance, and the soft work of becoming.",
+      "Between Then and Now gathers poems that live in the quiet intervals — the moments after decisions, the breaths between who we were and who we are becoming. With elegant restraint, Manazil Parvez Bhat writes about calm under pressure, love without performance, and the soft work of becoming.",
     themes: [
       "Staying calm under pressure",
       "Loving without seeking approval",

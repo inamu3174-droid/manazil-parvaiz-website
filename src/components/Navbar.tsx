@@ -37,7 +37,7 @@ export default function Navbar() {
           to="/"
           className="font-serif text-lg md:text-xl tracking-wide text-warm-black hover:opacity-80 transition-opacity"
         >
-          MANAZIL PARVAIZ
+          MANAZIL PARVEZ BHAT
         </Link>
 
         <ul className="hidden md:flex items-center gap-8">

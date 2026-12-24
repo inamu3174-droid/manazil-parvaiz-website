@@ -25,7 +25,7 @@ export default function Hero() {
           >
             MANAZIL
             <br />
-            PARVAIZ
+            PARVEZ BHAT
           </motion.h1>
 
           <motion.p
@@ -68,13 +68,13 @@ export default function Hero() {
           <div className="relative w-full max-w-md aspect-[3/4] overflow-hidden shadow-2xl bg-stone-900">
             <img
               src="/author-portrait.jpg"
-              alt="Manazil Parvaiz"
+              alt="Manazil Parvez Bhat"
               className="absolute inset-0 w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6">
               <p className="font-serif text-ivory text-lg tracking-wide">
-                Manazil Parvaiz
+                Manazil Parvez Bhat
               </p>
               <p className="text-[10px] tracking-[0.25em] uppercase text-stone-300 mt-1">
                 Writer · Observer · Dreamer

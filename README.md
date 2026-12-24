@@ -1,6 +1,6 @@
-# Manazil Parvaiz — Author Website
+# Manazil Parvez Bhat — Author Website
 
-Premium literary author portfolio for **Manazil Parvaiz**, featuring her collection of four books.
+Premium literary author portfolio for **Manazil Parvez Bhat**, featuring his collection of four books.
 
 **Aesthetic:** Contemporary Literature × Editorial Magazine × Luxury Publishing × Cinematic Portfolio
 

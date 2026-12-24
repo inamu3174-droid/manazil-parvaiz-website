@@ -14,7 +14,7 @@ export default function AuthorSection() {
           >
             <img
               src="/author-portrait.jpg"
-              alt="Manazil Parvaiz — Author"
+              alt="Manazil Parvez Bhat — Author"
               className="absolute inset-0 w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
@@ -35,7 +35,7 @@ export default function AuthorSection() {
               Quiet Places
             </h2>
             <p className="text-muted-gray leading-relaxed mb-4">
-              Manazil Parvaiz is a contemporary writer whose work explores the
+              Manazil Parvez Bhat is a contemporary writer whose work explores the
               emotions and experiences people often struggle to express — love
               and loss, the masks we wear, silent courage, and the space between
               who we were and who we are becoming.

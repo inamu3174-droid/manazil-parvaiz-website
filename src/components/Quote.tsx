@@ -20,7 +20,7 @@ export default function Quote() {
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
         >
-          — Manazil Parvaiz
+          — Manazil Parvez Bhat
         </motion.p>
       </div>
     </section>

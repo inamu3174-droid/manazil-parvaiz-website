@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start gap-10">
           <div>
             <p className="font-serif text-2xl tracking-wide">
-              MANAZIL PARVAIZ
+              MANAZIL PARVEZ BHAT
             </p>
             <p className="text-sm text-stone-400 mt-2 italic">
               Words that stay with you.
@@ -25,7 +25,7 @@ export default function Footer() {
               Contact
             </a>
             <a
-              href="https://instagram.com/ofc.manazil"
+              href="https://instagram.com/manazil.bhat"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-ivory transition-colors"
@@ -35,7 +35,7 @@ export default function Footer() {
           </nav>
         </div>
         <div className="mt-14 pt-8 border-t border-stone-800 flex flex-col sm:flex-row justify-between gap-4 text-xs text-stone-500">
-          <p>© 2026 Manazil Parvaiz. All rights reserved.</p>
+          <p>© 2026 Manazil Parvez Bhat. All rights reserved.</p>
           <p className="tracking-wide">Writer · Observer · Dreamer</p>
         </div>
       </div>
